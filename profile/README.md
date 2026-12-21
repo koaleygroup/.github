@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Replace with your KG logo (use a light version for dark mode) -->
-<img src="logo.svg" alt="Koaley Group" width="96" />
+<img src="./koaleygroup-github.jpg" alt="Koaley Group Cover" width="100%" />
 
 # Koaley Group
 
